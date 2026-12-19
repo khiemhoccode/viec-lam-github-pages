@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "jobs": [
   {
    "t": "Embedded Firmware Engineer",
@@ -6201,7 +6201,7 @@
    "src": "vn.joboko.com",
    "n": "# Forward Deployed Engineer (FDE)\nHồ Chí Minh\n\nThỏa thuận\n\n1 năm kinh nghiệm\n\nHạn nộp hồ sơ:\n\n16/12/2026(Còn 5 ngày)\n\nSắp hết thời gian ứng tuyển, chớp cơ hội ngay!\n\nKết nối với Nhà tuyển dụng để tìm ",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "data analysis Jobs in Viet Nam | ITviec",
@@ -6215,7 +6215,7 @@
    "src": "itviec.com",
    "n": "# 16 data analysis jobs in Vietnam\n## Product Manager (SQL, Data Analysis, Business Analysis)\nCÔNG TY TNHH RXDEVS VIỆT NAM Vietnam Small Logo\n\nCÔNG TY TNHH RXDEVS VIỆT NAM\n\nHybrid\n\nDa Nang\n\nHOT\n\nPoste",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Ecommerce Planner tại Publicis Groupe Vietnam — Ho Chi Minh City Metropolitan Area | Việc làm LinkedIn",
@@ -6229,7 +6229,7 @@
    "src": "vn.linkedin.com",
    "n": "# Ecommerce Planner\n#### Publicis Groupe Vietnam Ho Chi Minh City Metropolitan Area Nằm trong số 25 ứng viên đầu tiên Xem Publicis Groupe Vietnam đã tuyển dụng ai cho vai trò này\n\nPublicis Groupe Viet",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Senior Firmware Engineer tại Axon — Ho Chi Minh City | Việc làm LinkedIn",
@@ -6243,7 +6243,7 @@
    "src": "vn.linkedin.com",
    "n": "Title: Senior Firmware Engineer tại Axon — Ho Chi Minh City | Việc làm LinkedIn",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "DevOps Engineer (On-Premise) tại EmbedIT — Ho Chi Minh City, Vietnam | Việc làm LinkedIn",
@@ -6257,7 +6257,7 @@
    "src": "vn.linkedin.com",
    "n": "Title: DevOps Engineer (On-Premise) tại EmbedIT — Ho Chi Minh City, Vietnam | Việc làm LinkedIn",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển Frontend Specialist làm việc tại CÔNG TY CỔ PHẦN TƯ VẤN CÔNG NGHỆ NGS",
@@ -6271,7 +6271,7 @@
    "src": "topcv.vn",
    "n": "Title: Tuyển Frontend Specialist làm việc tại CÔNG TY CỔ PHẦN TƯ VẤN CÔNG NGHỆ NGS\nVui lòng bật chia sẻ vị trí để Toppy Ai gợi ý những cơ hội việc làm phù hợp nhất dành riêng cho bạn. CÔNG TY CỔ PHẦN ",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "AI Engineering Intern, Speech Recognition tại NVIDIA — Ho Chi Minh City | Việc làm LinkedIn",
@@ -6286,7 +6286,7 @@
    "src": "vn.linkedin.com",
    "n": "# AI Engineering Intern, Speech Recognition\n#### NVIDIA Ho Chi Minh City Xem NVIDIA đã tuyển dụng ai cho vai trò này\n\nNVIDIAHo Chi Minh City\n\nXem NVIDIA đã tuyển dụng ai cho vai trò này\n- ### Seniorit",
    "first_seen": "2026-12-16",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "DevOps/System Engineer tại Career Today — Ho Chi Minh City, Vietnam | Việc làm LinkedIn",
@@ -6843,6 +6843,62 @@
    "src": "vn.linkedin.com",
    "n": "Ứng tuyển cho BLE EMBEDDED SW ENGINEER tại FORVIA HELLA. Ho Chi Minh City vai Toàn thời gian Cấp trung cấp trò. Xem trách nhiệm, trình độ chuyên môn và các",
    "first_seen": "2026-12-18",
+   "isNew": true
+  },
+  {
+   "t": "Full-stack Developer (Java / ReactJS - Next.js) at 2nd RETAILING TECHNOLOGIES VIET NAM CO., LTD | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://itviec.com/it-jobs/senior-full-stack-developer-java-reactjs-next-js-2nd-retailing-technologies-viet-nam-co-ltd-3808",
+   "src": "itviec.com",
+   "n": "# Full-stack Developer (Java / ReactJS - Next.js)\n## More jobs for you\nPosted 2 days ago\n\n### Senior Full-stack Developer (Java / ReactJS - Next.js)\n\n2nd RETAILING TECHNOLOGIES VIET NAM CO., LTD Vietn",
+   "first_seen": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "t": "APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE) at Mynavi TechTus Vietnam | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://itviec.com/it-jobs/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-1547",
+   "src": "itviec.com",
+   "n": "# APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE)\n## More jobs for you\n### Bridge System Engineer (Japanese N1/N2)\nITviec Recruitment Consulting\n\nITviec Recruitment Consulting Vietnam Small Log",
+   "first_seen": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "t": "Blogic Systems tuyển dụng Technical Support Specialist (US Market) chất | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "fresher",
+   "tg": [
+    "IoT"
+   ],
+   "u": "https://itviec.com/viec-lam-it/technical-support-specialist-us-market-blogic-systems-3204",
+   "src": "itviec.com",
+   "n": "# Việc làm tương tự dành cho bạn\n## Senior Security Engineer\nCÔNG TY TNHH FINAN\n\nTại văn phòng\n\nTP Hồ Chí Minh\n\nHOT\n\nĐăng 3 ngày trước\n\n### Senior Network Engineer (AWS, Data Centre)\n\nTimo Vietnam Sma",
+   "first_seen": "2026-12-19",
+   "isNew": true
+  },
+  {
+   "t": "25+ Junior Golang Jobs, Employment December 14, 2026| Indeed",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "fresher",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://vn.indeed.com/q-junior-golang-vi%E1%BB%87c-l%C3%A0m.html",
+   "src": "vn.indeed.com",
+   "n": "# junior golang jobs\n  - View all Việc Ơi It Client jobs - Hà Nội jobs - Golang Developer jobs in Hà Nội\n  - Salary Search: Golang Software Developer - Mid-Level salaries in Hà Nội\n  - See popular que",
+   "first_seen": "2026-12-19",
    "isNew": true
   }
  ]
