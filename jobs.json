@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
   {
    "t": "Embedded Firmware Engineer",
@@ -221,235 +221,6 @@
    "src": "TopDev",
    "n": "Phát triển hệ thống camera và Edge AI.",
    "manual": true
-  },
-  {
-   "t": "[TM WINE] Tuyển Dụng Chuyên Viên Kinh Doanh tại TM Wine Việt Nam — Ho Chi Minh City | Việc làm LinkedIn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/tm-wine-tuy%E1%BB%83n-d%E1%BB%A5ng-chuy%C3%AAn-vi%C3%AAn-kinh-doanh-at-tm-wine-vi%E1%BB%87t-nam-4494627329",
-   "src": "vn.linkedin.com",
-   "n": "Title: [TM WINE] Tuyển Dụng Chuyên Viên Kinh Doanh tại TM Wine Việt Nam — Ho Chi Minh City | Việc làm LinkedIn\n### \\[TM WINE] Tuyển Dụng Chuyên Viên Kinh Doanh. #### TM Wine Việt Nam Ho Chi Minh City ",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "E-Commerce Operations - Shopee Channel tại Tuyển Dụng 247 — Ho Chi Minh City Metropolitan Area | Việc làm LinkedIn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/e-commerce-operations-shopee-channel-at-tuy%E1%BB%83n-d%E1%BB%A5ng-247-4493748835",
-   "src": "vn.linkedin.com",
-   "n": "Title: E-Commerce Operations - Shopee Channel tại Tuyển Dụng 247 — Ho Chi Minh City Metropolitan Area | Việc làm LinkedIn\n### E-Commerce Operations - Shopee Channel. #### Tuyển Dụng 247 Ho Chi Minh Ci",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Accounting & Office Admin (Ho Chi Minh, On-site) tại Nimble — Ho Chi Minh City Metropolitan Area | Việc làm LinkedIn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/accounting-office-admin-ho-chi-minh-on-site-at-nimble-4487215291",
-   "src": "vn.linkedin.com",
-   "n": "Title: Accounting & Office Admin (Ho Chi Minh, On-site) tại Nimble — Ho Chi Minh City Metropolitan Area | Việc làm LinkedIn\n### Accounting & Office Admin (Ho Chi Minh, On-site). NimbleHo Chi Minh City",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 13 việc làm react tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://careerviet.vn/viec-lam/react-tai-ho-chi-minh-kl8-vi.html",
-   "src": "careerviet.vn",
-   "n": "Title: Tuyển dụng 13 việc làm react tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn\nĐăng tuyển, Tìm ứng viên. Lương: 18 - 25 Triệu VND. Top EOC - Doanh Nghiệp Lớn. Lương: Lên đến 500.000 VND.",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 160 việc làm laptop tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://careerviet.vn/viec-lam/laptop-tai-ho-chi-minh-kl8-vi.html",
-   "src": "careerviet.vn",
-   "n": "Title: Tuyển dụng 160 việc làm laptop tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn\nĐăng tuyển, Tìm ứng viên. Lương: 15 - 18 Triệu VND. Top EOC - Doanh Nghiệp Lớn. Lương: 800 - 1.200 USD.",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 108 việc làm Embedded Linux Engineer MỚI 03/12/2026",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "Embedded"
-   ],
-   "u": "https://careerviet.vn/viec-lam/embedded-linux-engineer-k-vi.html",
-   "src": "careerviet.vn",
-   "n": "Tuyển dụng 108 việc làm Embedded Linux Engineer. Hồ Chí Minh Hạn. Hồ Chí Minh, Việt Nam - Tel: (84.28) 3822 6060. Tel: (84.24) 7305 6060",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Embedded Software Integration Engineer (C/C++, CAN) - LinkedIn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI",
-    "Embedded"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/embedded-software-integration-engineer-c-c%2B%2B-can-at-hcltech-vietnam-4495121766",
-   "src": "vn.linkedin.com",
-   "n": "Ứng tuyển cho Embedded Software Integration Engineer (C/C++, CAN) tại HCLTech Vietnam. Ho Chi Minh City, Vietnam vai Toàn thời gian Cấp độ không yêu cầu",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Analyst I Software Engineering / RR-0455917 tại DXC Technology — Ho Chi Minh City, Vietnam | Việc làm LinkedIn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "fresher",
-   "tg": [
-    "AI",
-    "Embedded"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/analyst-i-software-engineering-rr-0455917-at-dxc-technology-4495691684",
-   "src": "vn.linkedin.com",
-   "n": "### Embedded Software Integration Engineer (C/C++, CAN)\n- Backend Engineer\n  \n  ### Backend Engineer\n- Automation Software Developer\n  \n  ### Automation Software Developer [...] - Talented IT Graduate",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 390 việc làm co dien tu MỚI 01/12/2026 - CareerViet.vn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "Điện tử"
-   ],
-   "u": "https://careerviet.vn/viec-lam/co-dien-tu-k-vi.html",
-   "src": "careerviet.vn",
-   "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nURGENTMới\n\nMới\n\nTop EOC - Doanh Nghiệp Lớn\n\nCạnh tranh\n\n- Hồ Chí Minh\n\n<!--THE END-->\n\n- Cập nhật:\n\n<!--THE END-->\n\n- Cơ khí / Ô tô / Tự động hó",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 771 việc làm dev tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "Điện tử"
-   ],
-   "u": "https://careerviet.vn/viec-lam/dev-tai-ho-chi-minh-kl8-vi.html",
-   "src": "careerviet.vn",
-   "n": "CÔNG TY CỔ PHẦN DỊCH VỤ KỸ THUẬT LNDTuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nLương: 30 - 50 Triệu VND\n\n- Hồ Chí Minh\n\nSắp xếp theo\n\nURGENT\n\nMới\n\nURGENTMới\n\nTop EOC - Doanh Nghiệp Lớn\n\nCạnh tranh\n\n- H",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 21 việc làm plc hmi tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "Điện tử"
-   ],
-   "u": "https://careerviet.vn/viec-lam/plc-hmi-tai-ho-chi-minh-kl8-vi.html",
-   "src": "careerviet.vn",
-   "n": "VI\n\nĐăng tuyển, Tìm ứng viên\n\nĐăng tuyển, Tìm ứng viên\n\nTìm Ngay\n\nLọc\n\nLương: 12 - 20 Triệu VND\n\nCạnh tranh\n\nCạnh tranh\n\nTop EOC - Doanh Nghiệp Lớn\n\nCạnh tranh\n\nTop EOC - Doanh Nghiệp Lớn\n\nLương: 15 -",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "1,000+ Tại Nhà Online Jobs, Employment November 29, 2026| Indeed",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.indeed.com/q-t%E1%BA%A1i-nh%C3%A0-online-vi%E1%BB%87c-l%C3%A0m.html",
-   "src": "vn.indeed.com",
-   "n": "# tại nhà online jobs\n\nSort by:\n\nrelevance-date\n\n## Job Post Details\n\n##### Cộng Tác Viên Trực Tổng Đài (Online)\n\nThành phố Hồ Chí Minh\n\n3,000,000 VNĐ - 5,000,000 VNĐ a month\n\n\\-\n\nBán thời gian\n\n#### ",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "(C#/.NET) AI-Driven Full Stack Intern tại Hitachi Digital Services — Ho Chi Minh City Metropolitan Area | Việc làm Linke",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "fresher",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.linkedin.com/jobs/view/c%23-net-ai-driven-full-stack-intern-at-hitachi-digital-services-4495050655",
-   "src": "vn.linkedin.com",
-   "n": "We're proud to say we're an equal opportunity employer and welcome all applicants for employment without attention to race, colour, religion, sex, sexual orientation, gender identity, national origin,",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển dụng 3 việc làm tương tự ai engineer computer vision digital business tại Hồ Chí Minh MỚI 02/12/2026 - CareerViet.",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI",
-    "Computer Vision"
-   ],
-   "u": "https://careerviet.vn/viec-lam-tuong-tu/ai-engineer-computer-vision-digital-business-tai-ho-chi-minh-kl8q1629-vi.html",
-   "src": "careerviet.vn",
-   "n": "VI\n\nĐăng tuyển, Tìm ứng viên\n\nĐăng tuyển, Tìm ứng viên\n\nTìm Ngay\n\nLọc\n\nLương: 12 - 20 Triệu VND\n\nCạnh tranh\n\nCạnh tranh",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển Senior AI Engineer (LLM & Model Training) tại TẬP ĐOÀN VINGROUP - CÔNG TY TNHH DỊCH VỤ VÀ KINH DOANH VINFAST (VINF",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "fresher",
-   "tg": [
-    "AI",
-    "Embedded",
-    "Computer Vision"
-   ],
-   "u": "https://vn.joboko.com/viec-lam-senior-ai-engineer-llm-model-training-xvi6729200",
-   "src": "vn.joboko.com",
-   "n": "Vị trí:\n\nNhân viên\n\nHình thức làm việc:\n\nToàn thời gian\n\nViệc làm tương tự\n\nSenior AI Engineer (Computer Vision) - (Mid/Senior)\n\nVinSmart Future\n\nHà Nội, Hồ Chí Minh\n\nVinSmart Future\n\nThỏa thuận\n\nNhân",
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "t": "Tuyển [Q1] Công ty TNHH Krom tuyển dụng AI Engineer - Hồ Chí Minh tại Công ty TNHH Krom, Việc làm - Joboko",
-   "c": "",
-   "loc": "Hồ Chí Minh",
-   "lv": "mid",
-   "tg": [
-    "AI"
-   ],
-   "u": "https://vn.joboko.com/viec-lam-q1-cong-ty-tnhh-krom-tuyen-dung-ai-engineer-ho-chi-minh-xvi6842947",
-   "src": "vn.joboko.com",
-   "n": "### Quyền lợi\n\n- Salary: up to $2000\n- Employment Type: Full-time\n- Job Type: AI Engineer\n- Experience: Mid-level and above\n- Location: Onsite in Ho Chi Minh City\n- Company-sponsored laptop\n- Full SHU",
-   "first_seen": "2026-12-02",
-   "isNew": false
   },
   {
    "t": "Tuyển dụng 180 việc làm Business Developer tại Hồ Chí Minh MỚI 11/2026 - CareerViet.vn",
@@ -5298,7 +5069,7 @@
    "src": "vn.joboko.com",
    "n": "# AI Video Creator\nHồ Chí Minh\n\nThỏa thuận\n\n1 năm kinh nghiệm\n\nHạn nộp hồ sơ:\n\n07/01/2027(Còn 10 ngày)\n\nỨng tuyển sớm để được ưu tiên\n\nKết nối với Nhà tuyển dụng để tìm hiểu thông tin và gia tăng cơ h",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng AI CREATIVE DESIGNER (THIẾT KẾ & VIDEO) tại CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ GALAXY 2026 - CareerViet.vn",
@@ -5312,7 +5083,7 @@
    "src": "careerviet.vn",
    "n": "Nhân Viên Kinh Doanh Online\n\nNgành nghề\n\nTỉnh, Thành Phố\n\nTìm Ngay\n\nImage 5: CÔNG TY CỔ PHẦN XÂY DỰNG VÀ ĐẦU TƯ GALAXY\n\nImage 6: PREMIUMMới\n\n# AI CREATIVE DESIGNER (THIẾT KẾ & VIDEO)\n\nCÔNG TY CỔ PHẦN ",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tin học Đại dương tuyển dụng Senior Business Analyst (ERP & AI Solutions) chất | ITviec",
@@ -5326,7 +5097,7 @@
    "src": "itviec.com",
    "n": "# Tại sao bạn sẽ yêu thích làm việc tại đây\nTin học Đại dương\n\nMô hình công ty\n\nSản phẩm\n\nLĩnh vực công ty\n\nDịch Vụ và Tư Vấn IT\n\nQuy mô công ty\n\n151-300 nhân viên\n\nQuốc gia\n\nVietnam\n\nThời gian làm vi",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tin học Đại dương tuyển dụng Senior Business Analyst (ERP & AI Solutions) chất | ITviec",
@@ -5340,7 +5111,7 @@
    "src": "itviec.com",
    "n": "# Việc làm tương tự dành cho bạn\n## IT Business Analyst (English, API, Agile, AI)\nTại văn phòng\n\nTP Hồ Chí Minh\n\nSUPER HOT\n\nĐăng 2 ngày trước\n\n### [\\[HCM\\] Bridge System Engineer - AI Solutions (N1)](",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Senior Business Analyst (ERP & AI Solutions) at Tin học Đại dương | ITviec",
@@ -5354,7 +5125,7 @@
    "src": "itviec.com",
    "n": "# More jobs for you\n## IT Business Analyst (English, API, Agile, AI)\nS3 Corporation (S3Corp.) Vietnam Small Logo\n\nS3 Corporation (S3Corp.)\n\nAt office\n\nHo Chi Minh\n\nSUPER HOT\n\nPosted 2 days ago\n\n### [\\",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "deep learning Jobs in Viet Nam | ITviec",
@@ -5368,7 +5139,7 @@
    "src": "itviec.com",
    "n": "# 2 deep learning jobs in Vietnam\n## Middle AI Engineer (Python, LLM, NLP, Deep Learning)\nVIHAT Technology Vietnam Small Logo\n\nVIHAT Technology\n\nAt office\n\nHo Chi Minh\n\nPosted 19 days ago\n\n### TTS Kỹ ",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "SHINHAN DS tuyển dụng System Engineer (Server/Storage/SAN) chất | ITviec",
@@ -5382,7 +5153,7 @@
    "src": "itviec.com",
    "n": "# Việc làm tương tự dành cho bạn\n## Application Engineer (Python, SQL, API, Database, ETL)\nTại văn phòng\n\nTP Hồ Chí Minh\n\nSUPER HOT\n\nĐăng 5 ngày trước\n\n### Head of AI & AI-Native Transformation (LLM, ",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Web/App Front-end Engineer dùng AI - Hà Nội Up to $2500 at FIZEN | ITviec",
@@ -5396,7 +5167,7 @@
    "src": "itviec.com",
    "n": "# More jobs for you\n## Business Analyst (Figma, AI)\nPosted 8 days ago\n\n### Remote FullStack Engineer (AI/Python/ReactJS)\n\nGeoIntegrate Vietnam Small Logo\n\nGeoIntegrate\n\nRemote\n\nHa Noi - Da Nang - Ho C",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "FPT Software tuyển dụng Data Architect chất | ITviec",
@@ -5410,7 +5181,7 @@
    "src": "itviec.com",
    "n": "# Việc làm tương tự dành cho bạn\nĐăng 5 ngày trước\n\n### Database Developer (SQL Server/ Oracle / PostgreSQL)\n\nCESA Vietnam (part of CEVA Logistic) Vietnam Small Logo\n\nCESA Vietnam (part of CEVA Logist",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 238 việc làm tương tự Automation Engineer tại Hồ Chí Minh MỚI 29/12/2026 - CareerViet.vn",
@@ -5425,7 +5196,7 @@
    "src": "careerviet.vn",
    "n": "CÔNG TY CỔ PHẦN DỊCH VỤ KỸ THUẬT LNDTuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nLương: 30 - 50 Triệu VND\n- Hồ Chí Minh\nSắp xếp theo\n\nCạnh tranh\n- Cơ hội ứng tuyển chỉ còn:\n- Cập nhật:\n<!--THE END-->\n- C",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "IT Business Analyst (English, API, Agile, AI) at S3 Corporation (S3Corp.) | ITviec",
@@ -5439,7 +5210,7 @@
    "src": "itviec.com",
    "n": "# More jobs for you\nPosted 14 days ago\n\n### Data Engineer (SQL, Python, PostgreSQL, English, AI)\n\nS4BT Solutions for Business Travel. Vietnam Small Logo\n\nS4BT Solutions for Business Travel.\n\nHybrid\n\nH",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Backend Developer at SHINHAN DS | ITviec",
@@ -5453,7 +5224,7 @@
    "src": "itviec.com",
    "n": "# More jobs for you\n## Fullstack Developer (TypeScript, JavaScript, NodeJS)\nHo Chi Minh\n\nPosted 19 days ago\n\n### Application Support Engineer (Java, SQL, API, Linux)\n\nAdnovum Vietnam Vietnam Small Log",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Việc làm Backend Developer - VietUnion",
@@ -5467,7 +5238,7 @@
    "src": "jobsgo.vn",
    "n": "Ngành nghề:\n\nChú ý: Nếu bạn thấy rằng tin tuyển dụng này không đúng hoặc có dấu hiệu lừa đảo, hãy gửi phản ánh đến chúng tôi.\n\nLĩnh vực: Công nghệ thông tin\n\nĐịa chỉ: 35 Nguyễn Huệ, Phường Bến Nghé, Q",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 61 việc làm Software Engineer MỚI 29/12/2026 - CareerViet.vn",
@@ -5481,7 +5252,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nCạnh tranh\n- Khánh Hòa\n<!--THE END-->\n- Hạn nộp:\n- Cập nhật:\n<!--THE END-->\n- CNTT - Phần mềm\n- Cơ khí / Ô tô / Tự động hóa\n- CNTT - Phần cứng /",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "25+ Ios Developer Jobs, Employment in Thành Phố Hồ Chí Minh December 29, 2026| Indeed",
@@ -5495,7 +5266,7 @@
    "src": "vn.indeed.com",
    "n": "# ios developer jobs in Thành Phố Hồ Chí Minh\n  - Join in car marketplace project of company(Own product,Not out sourcing project).\n  - Review, analyze, and modify existing proprietary applications to",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Recruiting 41 restful Jobs 28/12/2026 - CareerViet.vn",
@@ -5509,7 +5280,7 @@
    "src": "careerviet.vn",
    "n": "Fast Recruitment & Job Search\n\nEN\n\nNew\n\nLương: 20 - 50 Triệu VND\n- Ha Noi\n<!--THE END-->\n- Expire Date:\n- Update:\n<!--THE END-->\n- IT - Software\n- Banking\n- IT - Hardware / Network\nCompetitive\n- Ho Ch",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 227 việc làm tương tự Process Engineer tại Hồ Chí Minh MỚI 29/12/2026 - CareerViet.vn",
@@ -5524,7 +5295,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nTop EOC - Doanh Nghiệp Lớn\n\nCạnh tranh\n- Hồ Chí Minh\n<!--THE END-->\n- Cơ hội ứng tuyển chỉ còn:\n- Cập nhật:\n<!--THE END-->\n- Cơ khí / Ô tô / Tự ",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "SHINHAN DS tuyển dụng Backend Developer chất | ITviec",
@@ -5538,7 +5309,7 @@
    "src": "itviec.com",
    "n": "# Việc làm tương tự dành cho bạn\n## Database Developer (SQL Server/ Oracle / PostgreSQL)\nCESA Vietnam (part of CEVA Logistic)\n\nLinh hoạt\n\nTP Hồ Chí Minh\n\nHOT\n\nĐăng 2 ngày trước\n\n### Senior Embedded So",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Senior Embedded Software Engineer (C++, Linux) at DXC Luxoft Vietnam | ITviec",
@@ -5553,7 +5324,7 @@
    "src": "itviec.com",
    "n": "# Job description\nOTA (Over-the-Air) software updates  \nConnectivity management (4G/5G)  \nVehicle-to-cloud communication  \nCustomer digital services  \nTechnologies:Embedded C/C++, AUTOSAR, Embedded Li",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 16 việc làm agency Thương mại điện tử MỚI 12/2026 - CareerViet.vn",
@@ -5567,7 +5338,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nMới\n\nLương: Lên đến 12 Triệu VND\n- Hà Nội\n<!--THE END-->\n- Cơ hội ứng tuyển chỉ còn:\n- Cập nhật:\n<!--THE END-->\n- Tiếp thị / Marketing\n- Ngành k",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 175 việc làm tại Quận Tân Phú - Hồ Chí Minh MỚI 29/12/2026 - CareerViet.vn",
@@ -5581,7 +5352,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nMới\n\nLương: 10 - 13 Triệu VND\n- Hồ Chí Minh\n<!--THE END-->\n- Hạn nộp:\n- Cập nhật:\n<!--THE END-->\n- Bán lẻ / Bán sỉ\n- Bán hàng / Kinh doanh\n- Vận",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 48 việc làm Frontend Developer MỚI 28/12/2026 - CareerViet.vn",
@@ -5596,7 +5367,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nLương: Lên đến 20 Triệu VND\n- Hà Nội\n<!--THE END-->\n- Hạn nộp:\n- Cập nhật:\n<!--THE END-->\n- CNTT - Phần mềm\n- Du lịch\n- CNTT - Phần cứng / Mạng\n",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 4.566 việc làm tương tự Remote Nhân viên SEO & Content cryptoblockchainfintechforex_UPTO 800USD NET tại Hồ Ch",
@@ -5611,7 +5382,7 @@
    "src": "careerviet.vn",
    "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nMới\n\nCạnh tranh\n- Hồ Chí Minh\n<!--THE END-->\n- Hạn nộp:\n- Cập nhật:\n<!--THE END-->\n- Tiếp thị / Marketing\n- Y tế / Chăm sóc sức khỏe / Thẩm mỹ /",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "Tuyển dụng 188 việc làm product development MỚI 29/12/2026 - CareerViet.vn",
@@ -5625,7 +5396,7 @@
    "src": "careerviet.vn",
    "n": "<!--THE END-->\n- Tiếp thị / Marketing\n- Bán hàng / Kinh doanh\nLương: 25 - 40 Triệu VND\n- Hồ Chí Minh\n- Hà Nội\n<!--THE END-->\n- Tiếp thị / Marketing\n- Sản xuất / Vận hành sản xuất\n- Bán hàng / Kinh doa",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "data science Jobs in Viet Nam | ITviec",
@@ -5639,7 +5410,7 @@
    "src": "itviec.com",
    "n": "# 10 data science jobs in Vietnam\n## Giảng viên/ Mentor Data Science\nCông Ty TNHH Edtech Cole\n\nHybrid\n\nHa Noi\n\nPosted 31 days ago\n\n### Associate Decision Scientist (Data Science)\n\nCrossian Vietnam Sma",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "100+ Content Moderator Remote Jobs, Employment December 28, 2026| Indeed",
@@ -5654,7 +5425,7 @@
    "src": "vn.indeed.com",
    "n": "# content moderator remote jobs\n  - Biên tập thông tin giới thiệu doanh nghiệp ngắn gọn, chính xác dựa trên website và tài liệu chính thức.\n  - 20h00 - 05h00 (ca đêm, nghỉ giữa ca 0h-1h).\n- 2407 HUB C",
    "first_seen": "2026-12-30",
-   "isNew": true
+   "isNew": false
   },
   {
    "t": "TPIsoftware Co., Ltd tuyển dụng Harness Engineer (Devops, Golang, AI/LLM) chất | ITviec",
@@ -5841,6 +5612,164 @@
    "src": "itviec.com",
    "n": "# 34 tester jobs in Vietnam\n## Middle Software Tester (Manual Tester, QA QC, AI)\nPosted 25 days ago\n\n### Fresher/Junior Manual Tester (Postman, AI, QA QC)\n\nMotorist Pte Ltd  Vietnam Small Logo\n\nMotori",
    "first_seen": "2027-01-01",
+   "isNew": true
+  },
+  {
+   "t": "TRUONG MINH THINH TECHNOLOGY JOINT STOCK COMPANY tuyển dụng AI Engineer (Python, PyTorch) chất | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://itviec.com/viec-lam-it/ai-engineer-python-pytorch-truong-minh-thinh-technology-joint-stock-company-0531",
+   "src": "itviec.com",
+   "n": "# AI Engineer (Python, PyTorch)\n## Việc làm tương tự dành cho bạn\nĐăng 12 ngày trước\n\n### AI Engineer (ML, LLM,Python, DevOps) - Senior\n\nGON TECH Vietnam Small Logo\n\nGON TECH\n\nTại văn phòng\n\nTP Hồ Chí",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "AI Engineer (Python, PyTorch) at TRUONG MINH THINH TECHNOLOGY JOINT STOCK COMPANY | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://itviec.com/it-jobs/ai-engineer-python-pytorch-truong-minh-thinh-technology-joint-stock-company-0531",
+   "src": "itviec.com",
+   "n": "# AI Engineer (Python, PyTorch)\n## More jobs for you\n### AI Engineer (ML, LLM,Python, DevOps) - Senior\nAt office\n\nHo Chi Minh\n\n+6\n\nHOT\n\nPosted 13 days ago\n\n### Agentic AI Engineer\n\nAccenture Vietnam S",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Khám phá TOP ngành nghề và việc làm tiềm năng tại TP.HCM trong tương lai",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://www.topcv.vn/nganh-nghe-tiem-nang-tai-tphcm",
+   "src": "topcv.vn",
+   "n": "# Khám phá TOP ngành nghề và việc làm tiềm năng tại TP.HCM trong tương lai\n## Những ngành nghề tiềm năng tại TP.HCM\n### Việc làm AI, Dữ liệu và Machine Learning tại TP.HCM\nNhững vị trí được dự báo sẽ ",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Senior Robotics & AI Engineer at Hitachi Digital Services — Ho Chi Minh City Metropolitan Area | LinkedIn Jobs",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://www.linkedin.com/jobs/view/senior-robotics-ai-engineer-at-hitachi-digital-services-4504975093",
+   "src": "linkedin.com",
+   "n": "# Senior Robotics & AI Engineer\n#### Hitachi Digital Services Ho Chi Minh City Metropolitan Area Be among the first 25 applicants See who Hitachi Digital Services has hired for this role\n\nHitachi Digi",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Senior IT Project Manager at Công ty TNHH Công nghệ Metatek | ITviec",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI"
+   ],
+   "u": "https://itviec.com/it-jobs/senior-it-project-manager-cong-ty-tnhh-cong-nghe-metatek-4427",
+   "src": "itviec.com",
+   "n": "# Why you'll love working here\nCông ty TNHH Công nghệ Metatek Vietnam Small Logo\n\nCông ty TNHH Công nghệ Metatek\n\n## More jobs for you\n\nSubscribe\n\n### Senior Business Analyst (ERP & AI Solutions)\n\nTin",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "[TP.HCM] TÌM VỊ TRÍ THỰC TẬP SINH… - SON VAN PHAT | VietnamWorks",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "fresher",
+   "tg": [
+    "IoT",
+    "Điện tử"
+   ],
+   "u": "https://www.vietnamworks.com/community/thao-luan/6b3370da9e2201d1842dd7e0",
+   "src": "vietnamworks.com",
+   "n": "# \\[TP.HCM] TÌM VỊ TRÍ THỰC TẬP SINH BACKEND / FULL-STACK…\nEm là Sơn Văn Phát, sinh viên năm 4 ngành Khoa học Máy tính – Trường ĐH Bách khoa ĐHQG-HCM (HCMUT). Hiện em đang tìm kiếm cơ hội thực tập vị ",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Tuyển dụng 25 việc làm Software Engineer tại Hồ Chí Minh MỚI 01/2027 - CareerViet.vn",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI",
+    "Điện tử"
+   ],
+   "u": "https://careerviet.vn/viec-lam/software-engineer-tai-ho-chi-minh-kl8-vi.html",
+   "src": "careerviet.vn",
+   "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nLương: 30 - 35 Triệu VND\n- Hồ Chí Minh\n<!--THE END-->\n- Cập nhật:\n<!--THE END-->\n- CNTT - Phần mềm\n- CNTT - Phần cứng / Mạng\nCạnh tranh\n- Hạn nộ",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Tuyển dụng 24 việc làm C#/.NET Developer tại Hồ Chí Minh MỚI 12/2026 - CareerViet.vn",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "Điện tử"
+   ],
+   "u": "https://careerviet.vn/viec-lam/c-net-developer-tai-ho-chi-minh-kl8-vi.html",
+   "src": "careerviet.vn",
+   "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nLương: 30 - 35 Triệu VND\n- Hồ Chí Minh\n<!--THE END-->\n- Cập nhật:\n<!--THE END-->\n- CNTT - Phần mềm\n- CNTT - Phần cứng / Mạng\nCạnh tranh\n- Hạn nộ",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Tuyển dụng 2.335 việc làm tương tự Chuyên viên tuyển dụng tại Hồ Chí Minh MỚI 01/01/2027 - CareerViet.vn",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI",
+    "Điện tử"
+   ],
+   "u": "https://careerviet.vn/viec-lam-tuong-tu/Chuy%C3%AAn-vi%C3%AAn-tuy%E1%BB%83n-d%E1%BB%A5ng-tai-ho-chi-minh-kl8-vi.html",
+   "src": "careerviet.vn",
+   "n": "- Hồ Chí Minh\n- Hà Nội\n- Bình Dương\n<!--THE END-->\n- Dịch vụ khách hàng\n- Nhân sự\n- Bán hàng / Kinh doanh\nURGENTMới\n\nLương: 10 - 13 Triệu VND\n- Cơ hội ứng tuyển chỉ còn:\n- Cập nhật:\n<!--THE END-->\n- H",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Tuyển dụng 25 việc làm Lập trình viên .NET tại Hồ Chí Minh MỚI 01/2027 - CareerViet.vn",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "Điện tử"
+   ],
+   "u": "https://careerviet.vn/viec-lam/lap-trinh-vien-net-tai-ho-chi-minh-kl8-vi.html",
+   "src": "careerviet.vn",
+   "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nLương: 30 - 35 Triệu VND\n- Hồ Chí Minh\n<!--THE END-->\n- Cập nhật:\n<!--THE END-->\n- CNTT - Phần mềm\n- CNTT - Phần cứng / Mạng\nCạnh tranh\n- Hạn nộ",
+   "first_seen": "2027-01-02",
+   "isNew": true
+  },
+  {
+   "t": "Tuyển dụng 2.360 việc làm tương tự thuc tap sinh dien tu vien thong he thong mang tại Hà Nội MỚI 01/01/2027 - CareerViet",
+   "c": "",
+   "loc": "Hồ Chí Minh",
+   "lv": "mid",
+   "tg": [
+    "AI",
+    "Điện tử"
+   ],
+   "u": "https://careerviet.vn/viec-lam-tuong-tu/thuc-tap-sinh-dien-tu-vien-thong-he-thong-mang-tai-ha-noi-kl4-vi.html",
+   "src": "careerviet.vn",
+   "n": "Tuyển dụng & Tìm kiếm việc làm nhanh\n\nVI\n\nSắp xếp theo\n\nLương: 35 - 50 Triệu VND\n- Hà Nội\n<!--THE END-->\n- Cơ hội ứng tuyển chỉ còn:\n- Cập nhật:\n<!--THE END-->\n- Quản lý điều hành\n- Nhà hàng / Khách s",
+   "first_seen": "2027-01-02",
    "isNew": true
   }
  ]
